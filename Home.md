@@ -6,10 +6,10 @@ This plugin is free and provided as is. If you found a bug, please submit it [he
 
 ## Table of Contents
 
-1. [Installation](wiki#installation)
+1. [Installation](#installation)
 1. [Updating to v1](Updating-to-v1)
-1. [Known Bug / Issue](wiki#know-bug--issue)
-1. [Screenshot](wiki#screenshot)
+1. [Known Bug / Issue](#known-bug--issue)
+1. [Screenshot](#screenshot)
 1. [FAQ](Frequently-Asked-Questions)
 
 ## Installation
