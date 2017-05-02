@@ -4,14 +4,6 @@ Add JNE, TIKI, POS, J&T, and RPX Shipping (Ongkos Kirim) to your WooCommerce sho
 
 This plugin is free and provided as is. If you found a bug, please submit it [here](https://github.com/hrsetyono/wc-indo-shipping/issues).
 
-## Table of Contents
-
-1. [Installation](#installation)
-1. [Updating to v1](Updating-to-v1)
-1. [Known Bug / Issue](#known-bug--issue)
-1. [Screenshot](#screenshot)
-1. [FAQ](Frequently-Asked-Questions)
-
 ## Installation
 
 1. Go to `WooCommerce > Settings > Shipping`. Open "Indo Shipping" tab.
