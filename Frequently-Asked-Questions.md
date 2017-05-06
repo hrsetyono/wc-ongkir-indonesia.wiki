@@ -2,4 +2,4 @@
 
 1. **Why does my API Key always wrong?** Make sure there's no empty space before or after the fields.
 
-1. **The Province / City info doesn't show up during Checkout!** There are two common problems: (1) Your host doesn't support a feature called "CURL", ask your customer support about this, and (2) Your theme has heavily modified Checkout page; go to Appearance > Theme and download a theme called "Storefront" and see whether you still got the issue.
+1. **Shipping Cost now show up during Checkout!** There are two common problems: (1) Your host doesn't support a feature called "CURL", try adding `phpinfo();` on your functions.php to see supported module, and (2) Your theme or other plugins clashed with this one. Try using the free **Storefront** theme and disable other plugins.
