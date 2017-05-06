@@ -16,11 +16,6 @@ This plugin is free and provided as is. If you found a bug, please submit it [he
 
 Done! Now you can see the shipping cost in your Checkout page after filling out all fields.
 
-## Known Bug / Issue
-
-- This plugin only works if the "Ship To" field is only Indonesia.
-- City and District field is located above Province. To change the order, [read here](Reorder-Fields)
-
 ## Screenshot
 
 ![Setting Page](http://cdn.setyono.net/indo-shipping/setting.jpg)
